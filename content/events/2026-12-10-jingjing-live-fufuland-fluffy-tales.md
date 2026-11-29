@@ -9,7 +9,7 @@ body: |
   A JingJing Yu live appearance titled “FuFuland Fluffy Tales” is listed in the JingJing fan schedule update dated 23 November 2026.
 
   The exact start time, platform and official announcement link have not yet been independently confirmed. Treat this listing as provisional and check JingJing’s and GMMTV’s official channels before making plans.
-source_url: "https://www.sotwe.com/janhaefanpage?lang=en"
+source_url: "https://janjingjing-schedule.vercel.app/"
 status: upcoming
 verified: false
 ---
